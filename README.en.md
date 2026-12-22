@@ -57,3 +57,11 @@ npm run preview  # serve the built output locally
 - `npm run verify`: runs all of the above in order.
 
 The repository also includes a pre- and post-deploy check tool.
+
+## License
+
+This repository is licensed under the [PolyForm Strict License 1.0.0](https://polyformproject.org/licenses/strict/1.0.0).
+
+- You may use it for non-commercial purposes such as personal study, research, and hobby projects.
+- Commercial use is not permitted.
+- Distributing the source code, or making modified versions and derivative works, is not permitted.
